@@ -1,6 +1,7 @@
-// Frontend-safe Supabase configuration. Paste your Project URL and publishable/anon key.
-// Never put the service_role key in this file.
-window.HYPSS_CONFIG={
-  SUPABASE_URL:'YOUR_SUPABASE_PROJECT_URL',
-  SUPABASE_PUBLISHABLE_KEY:'YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY'
+// Frontend-safe Supabase configuration
+// Never put your service_role or secret key here.
+
+window.HYPSS_CONFIG = {
+    SUPABASE_URL: "https://YOUR-ACTUAL-PROJECT-ID.supabase.co",
+    SUPABASE_PUBLISHABLE_KEY: "YOUR-ACTUAL-PUBLIC-KEY"
 };
