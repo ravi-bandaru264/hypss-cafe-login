@@ -363,7 +363,7 @@ function render(p) {
 function dashboard() {
   return `${heading(
     'Welcome, ' +
-    esc(user?.email?.split('@')[0] || 'admin') +
+    esc(user?.ToCafe.split('@')[0] || 'admin') +
     '! 👋',
     'Manage your cafe items, orders, inventory and reports from here.'
   )}
