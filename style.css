@@ -212,24 +212,41 @@ body:has(.login) {
     .login-form .wide { font-size: 15px; }
 }
 
-/* Increase cafe image width */
+/* Hypss-Cafe login image - show all categories */
 .login {
     grid-template-columns: 57% 43%;
 }
 
 .login-art {
     width: 100%;
-    background-size: cover;
+    min-width: 0;
+    background-image: url("assets/cafe-background.jpg");
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
+    overflow: hidden;
 }
 
+/* Keep login form properly aligned */
 .login-form {
     min-width: 0;
+    overflow: hidden;
 }
 
+.login-inner {
+    width: 100%;
+    max-width: 445px;
+}
+
+/* Mobile layout */
 @media (max-width: 760px) {
     .login {
         grid-template-columns: 1fr;
+    }
+
+    .login-art {
+        min-height: 280px;
+        height: 280px;
+        background-size: 100% 100%;
     }
 }
