@@ -212,9 +212,9 @@ body:has(.login) {
     .login-form .wide { font-size: 15px; }
 }
 
-/* Hypss-Cafe login image - show all categories */
+/* Hypss-Cafe image - wider layout */
 .login {
-    grid-template-columns: 57% 43%;
+    grid-template-columns: 60% 40%;
 }
 
 .login-art {
@@ -227,10 +227,11 @@ body:has(.login) {
     overflow: hidden;
 }
 
-/* Keep login form properly aligned */
+/* Login panel */
 .login-form {
     min-width: 0;
-    overflow: hidden;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
 .login-inner {
@@ -238,7 +239,7 @@ body:has(.login) {
     max-width: 445px;
 }
 
-/* Mobile layout */
+/* Responsive layout */
 @media (max-width: 760px) {
     .login {
         grid-template-columns: 1fr;
@@ -248,5 +249,9 @@ body:has(.login) {
         min-height: 280px;
         height: 280px;
         background-size: 100% 100%;
+    }
+
+    .login-form {
+        padding: 24px 18px;
     }
 }
