@@ -212,46 +212,39 @@ body:has(.login) {
     .login-form .wide { font-size: 15px; }
 }
 
-/* Hypss-Cafe image - wider layout */
-.login {
-    grid-template-columns: 60% 40%;
+/* Final Hypss-Cafe login layout adjustment */
+@media (min-width: 761px) {
+    .login {
+        grid-template-columns: 63% 37% !important;
+    }
+
+    .login-art {
+        width: 100%;
+        min-width: 0;
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        overflow: hidden;
+    }
+
+    .login-form {
+        min-width: 0;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .login-inner {
+        width: 100%;
+        max-width: 445px;
+    }
 }
 
-.login-art {
-    width: 100%;
-    min-width: 0;
-    background-image: url("assets/cafe-background.jpg");
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-    overflow: hidden;
-}
-
-/* Login panel */
-.login-form {
-    min-width: 0;
-    padding-left: 20px;
-    padding-right: 20px;
-}
-
-.login-inner {
-    width: 100%;
-    max-width: 445px;
-}
-
-/* Responsive layout */
 @media (max-width: 760px) {
     .login {
         grid-template-columns: 1fr;
     }
 
     .login-art {
-        min-height: 280px;
-        height: 280px;
         background-size: 100% 100%;
-    }
-
-    .login-form {
-        padding: 24px 18px;
     }
 }
