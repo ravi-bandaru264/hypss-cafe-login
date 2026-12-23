@@ -213,7 +213,7 @@ body:has(.login) {
 }
 /* Increase cafe image panel width slightly */
 .login {
-    grid-template-columns: 53% 47%;
+    grid-template-columns:75% 47%;
 }
 
 .login-art {
