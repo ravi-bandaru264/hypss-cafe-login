@@ -211,16 +211,21 @@ body:has(.login) {
     .login-options { font-size: 11px; gap: 5px; }
     .login-form .wide { font-size: 15px; }
 }
-/* Increase cafe image panel width slightly */
+
+/* Increase cafe image width */
 .login {
-    grid-template-columns:53% 47%;
+    grid-template-columns: 57% 43%;
 }
 
 .login-art {
     width: 100%;
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+.login-form {
+    min-width: 0;
 }
 
 @media (max-width: 760px) {
