@@ -212,39 +212,123 @@ body:has(.login) {
     .login-form .wide { font-size: 15px; }
 }
 
-/* Final Hypss-Cafe login layout adjustment */
+/* Hypss-Cafe final login page layout */
 @media (min-width: 761px) {
+
     .login {
-        grid-template-columns: 63% 37% !important;
+        width: min(1450px, calc(100% - 60px));
+        min-height: 780px;
+        margin: 30px auto;
+        padding: 0;
+
+        display: grid;
+        grid-template-columns: 58% 42%;
+
+        align-items: stretch;
+        overflow: hidden;
+        border-radius: 30px;
     }
 
+    /* Left image panel */
     .login-art {
         width: 100%;
         min-width: 0;
+        min-height: 780px;
+        height: 100%;
+
         background-size: 100% 100%;
         background-position: center;
         background-repeat: no-repeat;
-        overflow: hidden;
+
+        border-radius: 29px 0 0 29px;
     }
 
+    /* Right login panel */
     .login-form {
+        width: 100%;
         min-width: 0;
-        padding-left: 16px;
-        padding-right: 16px;
+        min-height: 780px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 35px 24px;
+        border-radius: 0 29px 29px 0;
     }
 
+    /* Increase login card height */
     .login-inner {
         width: 100%;
         max-width: 445px;
+        min-height: 650px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        padding: 38px 28px;
+        margin: auto;
+    }
+
+    .brand-icons {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .logo.small {
+        font-size: 38px;
+    }
+
+    .login-form h2 {
+        font-size: 30px;
+        margin: 16px 0 8px;
+    }
+
+    .welcome-name {
+        margin-bottom: 28px;
+    }
+
+    .login-form label {
+        margin-top: 18px;
+    }
+
+    .login-form input {
+        padding: 14px 15px;
+    }
+
+    .login-form .wide {
+        margin-top: 26px;
+        padding: 16px;
+    }
+
+    .login-form small {
+        margin-top: 28px;
     }
 }
 
+/* Mobile responsive layout */
 @media (max-width: 760px) {
     .login {
+        width: calc(100% - 20px);
+        min-height: auto;
+        margin: 10px auto;
         grid-template-columns: 1fr;
     }
 
     .login-art {
-        background-size: 100% 100%;
+        min-height: 280px;
+        height: 280px;
+        background-size: cover;
+    }
+
+    .login-form {
+        min-height: auto;
+        padding: 24px 18px;
+    }
+
+    .login-inner {
+        min-height: auto;
+        padding: 25px 20px;
     }
 }
