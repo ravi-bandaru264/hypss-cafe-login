@@ -332,3 +332,228 @@ body:has(.login) {
         padding: 25px 20px;
     }
 }
+
+/* ==========================================
+   HYPSS-CAFE DASHBOARD DESIGN FIX
+   ========================================== */
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.dashboard-heading h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    color: #28170c;
+}
+
+.dashboard-heading p {
+    margin: 0;
+    color: #826e5c;
+    font-size: 15px;
+}
+
+.date-badge {
+    white-space: nowrap;
+    background: #fff8ed;
+    border: 1px solid #ecd6bd;
+    border-radius: 30px;
+    padding: 12px 17px;
+    font-weight: 700;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 22px 0 30px;
+}
+
+.stat-card {
+    min-height: 112px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 5px 15px rgba(70, 35, 10, .08);
+}
+
+.stat-card span {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    color: #382315;
+}
+
+.stat-card strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 29px;
+    font-weight: 800;
+    color: #28170c;
+}
+
+.stat-icon {
+    width: 62px;
+    height: 62px;
+    flex: 0 0 62px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 31px;
+    background: rgba(255,255,255,.55);
+}
+
+.stat-orange {
+    background: #fff0dc;
+}
+
+.stat-green {
+    background: #e0f4df;
+}
+
+.stat-blue {
+    background: #dceaff;
+}
+
+.stat-purple {
+    background: #f0e0ff;
+}
+
+.section-title {
+    font-size: 25px;
+    font-weight: 800;
+    color: #572606;
+    margin: 25px 0 18px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.category-card {
+    min-width: 0;
+    min-height: 185px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    cursor: pointer;
+    background: linear-gradient(145deg, #fff8ed, #f4dfc5);
+    border: 1px solid #e8cfad;
+    border-radius: 17px;
+    box-shadow: 0 5px 13px rgba(75, 38, 10, .10);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 20px rgba(75, 38, 10, .16);
+}
+
+.category-emoji {
+    min-height: 115px;
+    display: grid;
+    place-items: center;
+    font-size: 65px;
+    background: linear-gradient(135deg, #6b300c, #c17a37);
+}
+
+.category-info {
+    min-height: 67px;
+    padding: 12px 14px;
+    background: #fff8ed;
+}
+
+.category-info h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #38200e;
+}
+
+.category-info span {
+    font-size: 13px;
+    color: #806b58;
+}
+
+.category-arrow {
+    position: absolute;
+    right: 13px;
+    bottom: 17px;
+    font-size: 23px;
+    color: #572606;
+}
+
+/* Sidebar coffee decoration */
+.side {
+    overflow: hidden;
+}
+
+.side::after {
+    content: "☕";
+    display: grid;
+    place-items: center;
+    margin-top: auto;
+    min-height: 150px;
+    font-size: 95px;
+    background: linear-gradient(160deg, #572606, #321403);
+    border-radius: 14px;
+}
+
+/* Responsive dashboard */
+@media (max-width: 1200px) {
+    .category-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .dashboard-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-heading h1 {
+        font-size: 24px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .stat-icon {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+        font-size: 22px;
+    }
+
+    .stat-card strong {
+        font-size: 20px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
