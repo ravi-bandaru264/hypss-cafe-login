@@ -880,8 +880,7 @@ const categoryImages = {
   'Juices':
     'https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700',
 
-  'Soft Drinks':
-    'https://moslenta.ru/thumb/1280x1280/smart/filters%3Aquality%2875%29/imgs/2022/08/23/07/5552989/1f64377230389dc951d331c06dcbefb2697b1e7a.jpg',
+  'Soft Drinks': 'assets/soft-drinks-category.jpg',
 
   'Biscuits':
     'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700',
