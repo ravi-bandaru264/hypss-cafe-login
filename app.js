@@ -869,26 +869,36 @@ async function dashboardPage() {
     }
   }
 
-  const categoryImages = {
-    'Coffee & Tea':
-      'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700',
-    'Snacks':
-      'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700',
-    'Juices':
-      'https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700',
-    'Soft Drinks':
-      'https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700',
-    'Biscuits':
-      'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700',
-    'Milk':
-      'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=700',
-    'Curd':
-      'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700',
-    'Icecreams':
-      'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700',
-    'Chinese Fast Food':
-      'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700'
-  };
+ 
+const categoryImages = {
+  'Coffee & Tea':
+    'https://tb-static.uber.com/prod/image-proc/processed_images/cf25957cc5e8e9d55bc0b7e2e8856ca3/fb86662148be855d931b37d6c1e5fcbe.jpeg',
+
+  'Snacks':
+    'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9a/ba/1b/samosa.jpg?h=-1&s=1&w=900',
+
+  'Juices':
+    'https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700',
+
+  'Soft Drinks':
+    'https://moslenta.ru/thumb/1280x1280/smart/filters%3Aquality%2875%29/imgs/2022/08/23/07/5552989/1f64377230389dc951d331c06dcbefb2697b1e7a.jpg',
+
+  'Biscuits':
+    'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700',
+
+  'Milk':
+    'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=700',
+
+  'Curd':
+    'https://ask-ayurveda.com/media/uploads/articles/curd.png',
+
+  'Icecreams':
+    'https://f.fcdn.app/imgs/170d7d/www.tienda.artico.uy/artiuy/fd7e/original/catalogo/FLK1001120_FLK1001120_2/2000-2000/lekker-1-9-lt-frutilla-crema-chocolate-lekker-1-9-lt-frutilla-crema-chocolate.jpg',
+
+  'Chinese Fast Food':
+    'https://tb-static.uber.com/prod/image-proc/processed_images/12b8a35ceb23d5555afa6662e51c4142/c67fc65e9b4e16a553eb7574fba090f1.jpeg'
+};
+
 
   $('#content').innerHTML = `
     <div class="dashboard-page">
