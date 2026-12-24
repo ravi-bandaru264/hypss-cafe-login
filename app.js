@@ -302,22 +302,8 @@ $('#logout').onclick = async () => {
 
 /* APPLICATION NAVIGATION */
 
-$('#app').onclick = e => {
-  let n = e.target.closest('[data-page]');
-  if (n) render(n.dataset.page);
-
-  let c = e.target.closest('[data-cat]');
-  if (c) categoryPage(c.dataset.cat);
-
-  let ed = e.target.closest('[data-edit]');
-  if (ed) editItem(ed.dataset.edit);
-
-  let rm = e.target.closest('[data-remove]');
-  if (rm) {
-    bill.splice(+rm.dataset.remove, 1);
-    updateBill();
-  }
-};
+/* Navigation and page actions are handled once at document level below. */
+$('#app').onclick = null;
 
 function heading(title, sub, extra = '') {
   return `<div class="heading">
@@ -330,78 +316,12 @@ function heading(title, sub, extra = '') {
   </div>`;
 }
 
-function render(p) {
-  page = p;
-
-  $$('[data-page]').forEach(b =>
-    b.classList.toggle('active', b.dataset.page === p)
-  );
-
-  $('#content').innerHTML = ({
-    dashboard: dashboard,
-    billing: billingPage,
-    orders: ordersPage,
-    inventory: inventoryPage,
-    reports: reportsPage,
-    settings: settingsPage
-  }[p] || dashboard)();
-
-  if (p === 'billing') wireBilling();
-  if (p === 'orders') loadOrders();
-  if (p === 'inventory') wireInventory();
-  if (p === 'reports') loadReports();
-  if (p === 'dashboard') stats();
-
-  if (p === 'settings') {
-    $('#saveSettings').onclick = saveSettings;
-  }
+async function render(p) {
+  await openPage(p);
 }
 
 /* DASHBOARD */
 
-function dashboard() {
-  return `${heading(
-    'Welcome, ' +
-    esc(
-      profile?.display_name ||
-      profile?.username ||
-      user?.email?.split('@')[0] ||
-      'admin'
-    ) +
-    '! 👋',
-    'Manage your cafe items, orders, inventory and reports from here.'
-  )}
-  <div class="stats">
-    <div class="stat">
-      <div class="ico">🛍️</div>
-      <div><label>Total Items</label><strong>${items.length}</strong></div>
-    </div>
-    <div class="stat">
-      <div class="ico">🛒</div>
-      <div><label>Today’s Orders</label><strong id="sorders">—</strong></div>
-    </div>
-    <div class="stat">
-      <div class="ico">₹</div>
-      <div><label>Today’s Sales</label><strong id="ssales">—</strong></div>
-    </div>
-    <div class="stat">
-      <div class="ico">👥</div>
-      <div><label>Active Users</label><strong>1</strong></div>
-    </div>
-  </div>
-  <h2 class="title">▦ Menu Categories</h2>
-  <div class="categories">
-    ${cats.map(c => `
-      <div class="cat" data-cat="${esc(c.name)}">
-        <div class="art">${c.emoji}</div>
-        <div class="info">
-          <h3>${esc(c.name)} →</h3>
-          <p>${items.filter(i => i.category === c.name).length} Items</p>
-        </div>
-      </div>
-    `).join('')}
-  </div>`;
-}
 /* MENU CATEGORIES */
 
 
@@ -953,7 +873,7 @@ async function dashboardPage() {
   $('#content').innerHTML = `
     <div class="dashboard-heading">
       <div>
-        <h1>Welcome, ${esc(user?.display_name || user?.username || 'Admin')}! 👋</h1>
+        <h1>Welcome, ${esc(profile?.display_name || profile?.username || user?.email?.split('@')[0] || 'Admin')}! 👋</h1>
         <p>Manage your cafe items, orders, inventory and reports from here.</p>
       </div>
       <div class="date-badge">📅 ${new Date().toLocaleDateString('en-IN', {
@@ -1165,9 +1085,9 @@ async function saveSettings() {
 /* PAGE INITIALIZATION */
 
 async function openPage(page) {
-  currentPage = page;
+  page = page;
 
-  $$('.nav button').forEach(b => {
+  $$('[data-page]').forEach(b => {
     b.classList.toggle('active', b.dataset.page === page);
   });
 
@@ -1211,21 +1131,24 @@ async function openPage(page) {
 
 document.addEventListener('click', event => {
   const nav = event.target.closest('[data-page]');
-
   if (nav) {
-    openPage(nav.dataset.page);
+    render(nav.dataset.page);
+    return;
+  }
+
+  const category = event.target.closest('[data-category], [data-cat]');
+  if (category) {
+    categoryPage(category.dataset.category || category.dataset.cat);
     return;
   }
 
   const edit = event.target.closest('[data-edit]');
-
   if (edit) {
     editItem(edit.dataset.edit);
     return;
   }
 
   const remove = event.target.closest('[data-remove]');
-
   if (remove) {
     bill.splice(Number(remove.dataset.remove), 1);
     updateBill();
@@ -1235,5 +1158,5 @@ document.addEventListener('click', event => {
 /* INITIAL DASHBOARD */
 
 function showDashboard() {
-  openPage('dashboard');
+  render('dashboard');
 }
