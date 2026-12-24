@@ -846,7 +846,6 @@ function wireInventory() {
   $('#invadd').onclick = () =>
     modalItem(cats[0].name);
 }
-/* DASHBOARD */
 
 async function dashboardPage() {
   let totalItems = items.length;
@@ -870,78 +869,136 @@ async function dashboardPage() {
     }
   }
 
+  const categoryImages = {
+    'Coffee & Tea':
+      'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700',
+    'Snacks':
+      'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700',
+    'Juices':
+      'https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700',
+    'Soft Drinks':
+      'https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700',
+    'Biscuits':
+      'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700',
+    'Milk':
+      'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=700',
+    'Curd':
+      'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700',
+    'Icecreams':
+      'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700',
+    'Chinese Fast Food':
+      'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700'
+  };
+
   $('#content').innerHTML = `
-    <div class="dashboard-heading">
-      <div>
-        <h1>Welcome, ${esc(profile?.display_name || profile?.username || user?.email?.split('@')[0] || 'Admin')}! 👋</h1>
-        <p>Manage your cafe items, orders, inventory and reports from here.</p>
-      </div>
-      <div class="date-badge">📅 ${new Date().toLocaleDateString('en-IN', {
-        weekday: 'short',
-        day: '2-digit',
-        month: 'short',
-        year: 'numeric'
-      })}</div>
-    </div>
+    <div class="dashboard-page">
 
-    <div class="stats-grid">
-      <div class="stat-card stat-orange">
-        <div class="stat-icon">🛍️</div>
+      <div class="dashboard-heading">
         <div>
-          <span>Total Items</span>
-          <strong>${totalItems}</strong>
+          <h1>
+            Welcome, ${esc(
+              profile?.display_name ||
+              profile?.username ||
+              user?.email?.split('@')[0] ||
+              'Admin'
+            )}! 👋
+          </h1>
+          <p>Manage your cafe items, orders, inventory and reports from here.</p>
+        </div>
+
+        <div class="date-badge">
+          📅 ${new Date().toLocaleDateString('en-IN', {
+            weekday: 'short',
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric'
+          })}
         </div>
       </div>
 
-      <div class="stat-card stat-green">
-        <div class="stat-icon">🛒</div>
-        <div>
-          <span>Today's Orders</span>
-          <strong>${todayOrders}</strong>
-        </div>
-      </div>
+      <div class="stats-grid">
 
-      <div class="stat-card stat-blue">
-        <div class="stat-icon">₹</div>
-        <div>
-          <span>Today's Sales</span>
-          <strong>${money(todaySales)}</strong>
-        </div>
-      </div>
-
-      <div class="stat-card stat-purple">
-        <div class="stat-icon">👥</div>
-        <div>
-          <span>Active Users</span>
-          <strong>1</strong>
-        </div>
-      </div>
-    </div>
-
-    <h2 class="section-title">▦ Menu Categories</h2>
-
-    <div class="category-grid">
-      ${cats.map(c => {
-        let count = items.filter(i => i.category === c.name).length;
-
-        return `
-          <div class="category-card" data-category="${esc(c.name)}">
-            <div class="category-emoji">${c.emoji || '🍽️'}</div>
-            <div class="category-info">
-              <h3>${esc(c.name)}</h3>
-              <span>${count} Items</span>
-            </div>
-            <span class="category-arrow">→</span>
+        <div class="stat-card stat-orange">
+          <div class="stat-icon">🛍️</div>
+          <div>
+            <span>Total Items</span>
+            <strong>${totalItems}</strong>
           </div>
-        `;
-      }).join('')}
+        </div>
+
+        <div class="stat-card stat-green">
+          <div class="stat-icon">🛒</div>
+          <div>
+            <span>Today's Orders</span>
+            <strong>${todayOrders}</strong>
+          </div>
+        </div>
+
+        <div class="stat-card stat-blue">
+          <div class="stat-icon">₹</div>
+          <div>
+            <span>Today's Sales</span>
+            <strong>${money(todaySales)}</strong>
+          </div>
+        </div>
+
+        <div class="stat-card stat-purple">
+          <div class="stat-icon">👥</div>
+          <div>
+            <span>Active Users</span>
+            <strong>1</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 class="section-title">▦ Menu Categories</h2>
+
+      <div class="category-grid">
+
+        ${cats.map(c => {
+          const count = items.filter(
+            i => i.category === c.name
+          ).length;
+
+          const photo = categoryImages[c.name];
+
+          return `
+            <div class="category-card"
+                 data-category="${esc(c.name)}">
+
+              <div class="category-photo">
+                <img
+                  src="${photo || ''}"
+                  alt="${esc(c.name)}"
+                  loading="lazy"
+                  onerror="this.style.display='none';"
+                />
+              </div>
+
+              <div class="category-info">
+                <div>
+                  <h3>${esc(c.name)}</h3>
+                  <span>${count} Items</span>
+                </div>
+                <span class="category-arrow">→</span>
+              </div>
+
+            </div>
+          `;
+        }).join('')}
+
+      </div>
     </div>
   `;
 
   $$('.category-card').forEach(card => {
-    card.onclick = () => categoryPage(card.dataset.category);
+    card.onclick = () => {
+      categoryPage(card.dataset.category);
+    };
   });
 }
+
 
 /* REPORTS */
 
