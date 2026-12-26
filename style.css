@@ -779,5 +779,5 @@ body:has(.login) {
 
 .category-card[data-category="Soft Drinks"] .category-photo img {
   object-fit: cover !important;
-  object-position: center top !important;
+  object-position: center 15% !important;
 }
