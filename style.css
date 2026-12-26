@@ -751,3 +751,23 @@ body:has(.login) {
   display: block;
 }
 
+/* FIX: Fill category images without brown side spaces */
+
+.category-photo {
+  width: 100%;
+  height: 130px;
+  overflow: hidden;
+  background: transparent;
+  padding: 0;
+}
+
+.category-photo img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center center;
+  display: block;
+  margin: 0;
+}
+
