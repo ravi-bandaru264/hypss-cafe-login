@@ -771,3 +771,13 @@ body:has(.login) {
   margin: 0;
 }
 
+
+/* Soft Drinks only - show complete bottle caps */
+.category-card[data-category="Soft Drinks"] .category-photo {
+  overflow: hidden;
+}
+
+.category-card[data-category="Soft Drinks"] .category-photo img {
+  object-fit: cover !important;
+  object-position: center top !important;
+}
