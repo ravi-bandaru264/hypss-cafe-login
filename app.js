@@ -877,8 +877,11 @@ const categoryImages = {
   'Snacks':
     'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9a/ba/1b/samosa.jpg?h=-1&s=1&w=900',
 
-  'Juices':
-    'https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700',
+ 
+ 'Juices': 'assets/juices-category.jpg',
+
+'Soft Drinks': 'assets/soft-drinks-category.jpg',
+
 
   'Soft Drinks': 'assets/soft-drinks-category.jpg',
 
