@@ -494,21 +494,33 @@ body:has(.login) {
     color: #572606;
 }
 
-/* Sidebar coffee decoration */
+
+/* Sidebar coffee image decoration */
 .side {
     overflow: hidden;
 }
 
 .side::after {
-    content: "☕";
-    display: grid;
-    place-items: center;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 250px;
+    min-height: 250px;
     margin-top: auto;
-    min-height: 150px;
-    font-size: 95px;
-    background: linear-gradient(160deg, #572606, #321403);
+    background-image: url("assets/sidebar-coffee.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
     border-radius: 14px;
 }
+
+/* Hide decoration on mobile sidebar */
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
 
 /* Responsive dashboard */
 @media (max-width: 1200px) {
