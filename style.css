@@ -682,7 +682,12 @@ body:has(.login) {
   object-position: center top;
   display: block;
 }
-
+/* Show the complete Biscuits and snacks image */
+.category-card[data-category="Biscuits, Lay's Chips & Chocolates"] .category-photo img {
+  object-fit: contain;
+  object-position: center center;
+  background: #5c2b0d;
+}
 
 
 .category-info {
