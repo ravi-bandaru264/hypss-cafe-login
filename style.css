@@ -495,11 +495,11 @@ body:has(.login) {
 }
 
 
-
 /* Full-width sidebar coffee image */
 .side {
     display: flex;
     flex-direction: column;
+    background-color: #542407;
 }
 
 .side::after {
