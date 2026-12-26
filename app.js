@@ -871,8 +871,8 @@ async function dashboardPage() {
 
  
 const categoryImages = {
-  'Coffee & Tea':
-    'https://tb-static.uber.com/prod/image-proc/processed_images/cf25957cc5e8e9d55bc0b7e2e8856ca3/fb86662148be855d931b37d6c1e5fcbe.jpeg',
+  
+  'Coffee & Tea': 'assets/coffee-tea-category.jpg',
 
   'Snacks':
     'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9a/ba/1b/samosa.jpg?h=-1&s=1&w=900',
@@ -880,7 +880,7 @@ const categoryImages = {
  
  'Juices': 'assets/juices-category.jpg',
 
-'Soft Drinks': 'assets/soft-drinks-category.jpg',
+ 'Soft Drinks': 'assets/soft-drinks-category.jpg',
 
 
   'Soft Drinks': 'assets/soft-drinks-category.jpg',
