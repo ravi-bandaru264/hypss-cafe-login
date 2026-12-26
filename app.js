@@ -52,7 +52,7 @@ const catSeed = [
   ['Soft Drinks', '🥤', [
     'Coca-Cola', 'Sprite', 'Fanta', 'Thums Up', 'Soda', 'Mineral Water'
   ]],
-  ['Biscuits', '🍪', [
+  ['Biscuits, Lay’s Chips & Chocolates', '🍪', [
     'Butter Biscuits', 'Chocolate Cookies', 'Oreo', 'Cream Biscuits'
   ]],
   ['Milk', '🥛', [
@@ -885,8 +885,7 @@ const categoryImages = {
 
   'Soft Drinks': 'assets/soft-drinks-category.jpg',
 
-  'Biscuits':
-    'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700',
+   'Biscuits': 'assets/biscuits-category.jpg',
 
   'Milk':
     'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=700',
