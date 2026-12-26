@@ -512,6 +512,7 @@ body:has(.login) {
     background-position: center center;
     background-repeat: no-repeat;
     border-radius: 14px;
+
 }
 
 /* Hide decoration on mobile sidebar */
