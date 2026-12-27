@@ -52,7 +52,7 @@ const catSeed = [
   ['Soft Drinks', '🥤', [
     'Coca-Cola', 'Sprite', 'Fanta', 'Thums Up', 'Soda', 'Mineral Water'
   ]],
-  ['Biscuits, Lay’s Chips & Chocolates', '🍪', [
+  ['Biscuits, Lay’s Chips', '🍪', [
     'Butter Biscuits', 'Chocolate Cookies', 'Oreo', 'Cream Biscuits'
   ]],
   ['Milk', '🥛', [
