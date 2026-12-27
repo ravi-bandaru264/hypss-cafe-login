@@ -494,21 +494,13 @@ body:has(.login) {
     color: #572606;
 }
 
-/* Sidebar coffee brown background */
+
+/* Hypss-Cafe sidebar background */
 .side {
-    width: 245px;
-    position: fixed;
-    inset: 0 auto 0 0;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(
-        180deg,
-        #4c1f05 0%,
-        #793808 70%,
-        #4c1f05 100%
-    );
-    color: #fff;
-    overflow: hidden;
+    background: #421B04 !important;
+    background-color: #421B04 !important;
 }
 
 
