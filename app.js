@@ -877,7 +877,6 @@ const categoryImages = {
   'Snacks':
     'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9a/ba/1b/samosa.jpg?h=-1&s=1&w=900',
 
- 
  'Juices': 'assets/juices-category.jpg',
 
  'Soft Drinks': 'assets/soft-drinks-category.jpg',
@@ -890,9 +889,9 @@ const categoryImages = {
 
   'Icecreams':
     'https://f.fcdn.app/imgs/170d7d/www.tienda.artico.uy/artiuy/fd7e/original/catalogo/FLK1001120_FLK1001120_2/2000-2000/lekker-1-9-lt-frutilla-crema-chocolate-lekker-1-9-lt-frutilla-crema-chocolate.jpg',
-
-  'Chinese Fast Food':
-    'https://tb-static.uber.com/prod/image-proc/processed_images/12b8a35ceb23d5555afa6662e51c4142/c67fc65e9b4e16a553eb7574fba090f1.jpeg'
+  
+  'Chinese Fast Food': 'assets/chinese-fast-food-category.png',
+  
 };
 
 
