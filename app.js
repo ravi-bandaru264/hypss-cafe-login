@@ -887,8 +887,7 @@ const categoryImages = {
 
   'Curd': 'assets/curd-category.jpg',
 
-  'Icecreams':
-    'https://f.fcdn.app/imgs/170d7d/www.tienda.artico.uy/artiuy/fd7e/original/catalogo/FLK1001120_FLK1001120_2/2000-2000/lekker-1-9-lt-frutilla-crema-chocolate-lekker-1-9-lt-frutilla-crema-chocolate.jpg',
+  'Icecreams': 'assets/icecreams-category.png',
   
   'Chinese Fast Food': 'assets/chinese-fast-food-category.png',
   
