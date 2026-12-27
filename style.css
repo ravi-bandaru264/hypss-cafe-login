@@ -494,30 +494,64 @@ body:has(.login) {
     color: #572606;
 }
 
-
-/* Full-width sidebar coffee image */
+/* Sidebar coffee brown background */
 .side {
+    width: 245px;
+    position: fixed;
+    inset: 0 auto 0 0;
     display: flex;
     flex-direction: column;
-    background-color: #542407;
+    background: linear-gradient(
+        180deg,
+        #4c1f05 0%,
+        #793808 70%,
+        #4c1f05 100%
+    );
+    color: #fff;
+    overflow: hidden;
 }
 
-/* Coffee image blended into sidebar */
+/* Coffee image blended into sidebar background */
 .side::after {
     content: "";
     display: block;
-    width: calc(100% + 28px);
+    width: 100%;
     height: 290px;
     min-height: 290px;
     margin-top: auto;
-    margin-left: -14px;
-    margin-right: -14px;
+    flex-shrink: 0;
 
-    background-color: #542407;
     background-image: url("assets/sidebar-coffee.jpg");
     background-size: cover;
     background-position: center bottom;
     background-repeat: no-repeat;
+
+    border: none;
+    border-radius: 0;
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 18%,
+        black 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 18%,
+        black 100%
+    );
+}
+
+/* Hide coffee decoration on mobile */
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
+
 
     /* Smooth blending at both top and bottom */
 -webkit-mask-image: linear-gradient(
