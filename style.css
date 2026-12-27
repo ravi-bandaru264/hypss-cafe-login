@@ -873,47 +873,6 @@ mask-image: linear-gradient(
 }
 
 
-/* =========================================
-   HYPSS CAFE - REMOVE WHITE GAP ABOVE
-   CATEGORY IMAGES
-========================================= */
-
-.category-card {
-    padding: 0 !important;
-    overflow: hidden !important;
-    border-radius: 16px !important;
-    background: #fff8ed !important;
-    border: none !important;
-}
-
-.category-photo {
-    width: 100% !important;
-    height: 145px !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    overflow: hidden !important;
-    border: none !important;
-    border-radius: 16px 16px 0 0 !important;
-    background: transparent !important;
-}
-
-.category-photo img {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center center !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-}
-
-.category-info {
-    margin: 0 !important;
-    border: none !important;
-    border-radius: 0 0 16px 16px !important;
-    background: #fff8ed !important;
-}
 
 
 /* FINAL FIX - CATEGORY IMAGE TOP WHITE GAP */
