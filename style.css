@@ -871,3 +871,29 @@ mask-image: linear-gradient(
   object-fit: cover !important;
   object-position: center 15% !important;
 }
+
+/* Remove white space above dashboard category images */
+.category-card {
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+
+.category-photo {
+    width: 100%;
+    height: 145px;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    background: transparent !important;
+    border-radius: 0 !important;
+}
+
+.category-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    margin: 0;
+    padding: 0;
+}
