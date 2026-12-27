@@ -519,16 +519,22 @@ body:has(.login) {
     background-position: center bottom;
     background-repeat: no-repeat;
 
-    -webkit-mask-image: linear-gradient(
-        to bottom,
-        transparent 0%,
-        black 25%
-    );
-    mask-image: linear-gradient(
-        to bottom,
-        transparent 0%,
-        black 25%
-    );
+    /* Smooth blending at both top and bottom */
+-webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 18%,
+    black 88%,
+    transparent 100%
+);
+
+mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 18%,
+    black 88%,
+    transparent 100%
+);
 
     border: none;
     border-radius: 0;
