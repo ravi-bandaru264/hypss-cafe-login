@@ -882,10 +882,9 @@ const categoryImages = {
 
  'Soft Drinks': 'assets/soft-drinks-category.jpg',
   
-'Biscuits, Lay’s Chips': 'assets/biscuits-category.jpg',
+ 'Biscuits, Lay’s Chips': 'assets/biscuits-category.jpg',
 
-  'Milk':
-    'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=700',
+  'Milk': 'assets/milk-category.jpg',
 
   'Curd':
     'https://ask-ayurveda.com/media/uploads/articles/curd.png',
