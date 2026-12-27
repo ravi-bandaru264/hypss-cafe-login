@@ -769,7 +769,7 @@ mask-image: linear-gradient(
   display: block;
 }
 /* Show the complete Biscuits and snacks image */
-.category-card[data-category="Biscuits, Lay's Chips & Chocolates"] .category-photo img {
+.category-card[data-category="Biscuits,Lay's Chips"] .category-photo img {
   object-fit: contain;
   object-position: center center;
   background: #5c2b0d;
