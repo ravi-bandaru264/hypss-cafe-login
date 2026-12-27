@@ -512,7 +512,7 @@ body:has(.login) {
 }
 
 
-/* Coffee image blended smoothly into sidebar */
+/* Coffee image with transparent fading edges */
 .side::after {
     content: "";
     display: block;
@@ -522,33 +522,34 @@ body:has(.login) {
     margin-top: auto;
     flex-shrink: 0;
 
-    background-color: #542407;
-
-    background-image:
-        linear-gradient(
-            to bottom,
-            #542407 0%,
-            transparent 28%,
-            transparent 82%,
-            #542407 100%
-        ),
-        linear-gradient(
-            to right,
-            #542407 0%,
-            transparent 15%,
-            transparent 85%,
-            #542407 100%
-        ),
-        url("assets/sidebar-coffee.jpg");
-
-    background-size: 100% 100%, 100% 100%, cover;
-    background-position: center, center, center bottom;
+    background-image: url("assets/sidebar-coffee.jpg");
+    background-size: cover;
+    background-position: center bottom;
     background-repeat: no-repeat;
 
     border: none;
-    border-radius: 0;
-    box-shadow: none;
     outline: none;
+    box-shadow: none;
+    border-radius: 0;
+
+    /* Fade all four edges into the existing sidebar */
+    -webkit-mask-image:
+        linear-gradient(to bottom, transparent 0%, black 20%, black 78%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to bottom, transparent 0%, black 20%, black 78%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
 }
 
 /* Hide coffee image on mobile */
