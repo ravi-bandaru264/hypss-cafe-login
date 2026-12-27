@@ -873,41 +873,36 @@ mask-image: linear-gradient(
 }
 
 
-
-
-/* FINAL FIX - CATEGORY IMAGE TOP WHITE GAP */
+/* Hypss Cafe - Category image correction */
 
 .category-card {
     padding: 0 !important;
     overflow: hidden !important;
     background: #fff8ed !important;
-    border: none !important;
 }
 
-.category-card > .category-photo {
-    display: block !important;
-    position: relative !important;
-    width: calc(100% + 36px) !important;
+.category-photo {
+    width: 100% !important;
     height: 145px !important;
-    margin: -18px -18px 0 !important;
+    margin: 0 !important;
     padding: 0 !important;
     overflow: hidden !important;
+    background: transparent !important;
     border: none !important;
     border-radius: 16px 16px 0 0 !important;
-    background: transparent !important;
 }
 
-.category-card > .category-photo img {
+.category-photo img {
     display: block !important;
     width: 100% !important;
     height: 100% !important;
     object-fit: cover !important;
+    object-position: center center !important;
     margin: 0 !important;
     padding: 0 !important;
-    border: none !important;
 }
 
-.category-card .category-info {
+.category-info {
     margin: 0 !important;
     background: #fff8ed !important;
 }
