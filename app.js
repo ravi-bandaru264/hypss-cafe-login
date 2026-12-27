@@ -882,7 +882,7 @@ const categoryImages = {
 
  'Soft Drinks': 'assets/soft-drinks-category.jpg',
   
-'Biscuits, Lay’s Chips & Chocolates': 'assets/biscuits-category.jpg',
+'Biscuits, Lay’s Chips': 'assets/biscuits-category.jpg',
 
   'Milk':
     'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=700',
