@@ -1,0 +1,1119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');:root{--b:#672b07;--b2:#8b430f;--o:#bf6718;--cream:#fff8ef;--line:#ecd6bd;--muted:#826e5c;--txt:#2c190d}*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial;background:#f4e5d1;color:var(--txt)}button,input,select{font:inherit}button{cursor:pointer}.hidden{display:none!important}.login{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding:clamp(16px,7.5vw,130px);background:linear-gradient(135deg,#e9d7be,#f8eddd);align-items:stretch}.login-art{position:relative;border-radius:20px 0 0 20px;background:linear-gradient(#2e140430,#2e140480),url('assets/cafe-background.jpg') center/cover,#6c310a;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:calc(100vh - 170px)}.login-art-content{padding:20px;text-shadow:0 2px 5px #2b120a66}.login-art .logo{font-size:48px}.login-art h1{font:800 40px Georgia;margin:8px}.login-art p{font-size:17px}.bottom{position:absolute;bottom:25px;left:25px}.login-form{background:#fff9f1;border-radius:0 20px 20px 0;display:flex;flex-direction:column;justify-content:center;padding:clamp(25px,4vw,65px);text-align:center}.login-inner{width:100%;max-width:560px;margin:auto}.logo.small{font-size:30px;color:var(--b)}.login-form h2{font-size:28px;margin:18px 0 5px}.welcome-name{color:#a44b08;font-weight:700;font-size:13px;margin:10px 0 22px}.muted,small{color:var(--muted)}label{display:block;text-align:left;font-weight:600;font-size:13px;margin:16px 0 7px}.login-options{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:12px}.login-options .remember{display:flex;align-items:center;gap:7px;margin:0;font-weight:400}.login-options input{width:auto;margin:0}.login-options a{color:#9a460b;text-decoration:none;font-weight:700}.login-options a:hover{text-decoration:underline}.login-form small{display:block;margin-top:20px;font-size:11px}.login-form .copyright{margin-top:12px}input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;outline:none}input:focus,select:focus{border-color:var(--o);box-shadow:0 0 0 3px #bf671820}.primary{background:linear-gradient(90deg,var(--b),var(--o));color:white;border:0;border-radius:10px;padding:13px 16px;font-weight:700}.wide{width:100%;margin-top:24px}.login-form small{margin-top:22px}.side{width:245px;position:fixed;inset:0 auto 0 0;background:linear-gradient(#4c1f05,#793808 70%,#4c1f05);color:#fff;padding:20px 14px;display:flex;flex-direction:column}.sidebrand{font-size:21px;font-weight:800;padding:10px 8px 25px;border-bottom:1px solid #ffffff25}.side>small{color:#eac38a;letter-spacing:2px;margin:20px 10px 10px}.side nav{display:grid;gap:5px}.side nav button{border:0;background:transparent;color:#f9e7d3;text-align:left;padding:13px;border-radius:9px;font-weight:600}.side nav button.active,.side nav button:hover{background:linear-gradient(90deg,#ffdf9e,#ffc96d);color:#512305}.logout{margin-top:auto;background:transparent;color:white;border:1px solid #d69a5d;padding:12px;border-radius:9px;font-weight:700}main{margin-left:245px;min-height:100vh}header{height:72px;background:#5a2505;color:#fff;padding:22px 28px;font-weight:800;box-shadow:0 2px 6px #32130020}header span{font-weight:400;color:#eed4b2;margin-left:15px}header b{float:right;font-size:13px}#content{padding:27px;max-width:1600px;margin:auto}.heading{display:flex;justify-content:space-between;gap:14px;align-items:start;margin-bottom:22px}.heading h1{margin:0 0 8px;font-size:29px}.heading p{margin:0;color:var(--muted)}.date{border:1px solid var(--line);background:#fff3e2;border-radius:25px;padding:10px 14px;font-weight:600}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:24px}.stat,.panel,.cat,.menuitem,.report{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 7px 22px #6b2b0810}.stat{padding:17px;display:flex;gap:12px;align-items:center}.stat .ico{font-size:27px;background:#fff0dc;padding:12px;border-radius:50%}.stat label{margin:0;color:var(--muted)}.stat strong{display:block;font-size:24px;margin-top:5px}.title{font-size:21px;margin:25px 0 15px}.categories,.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.cat{overflow:hidden;cursor:pointer}.cat:hover{transform:translateY(-2px)}.cat .art{height:130px;background:linear-gradient(135deg,#532406,#c17632);display:grid;place-items:center;font-size:62px}.cat .info{padding:13px}.cat h3{margin:0 0 6px}.cat p{margin:0;color:var(--muted);font-size:13px}.panel{padding:19px;margin-bottom:18px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.secondary,.outline,.danger{border:1px solid var(--line);background:white;color:var(--b);padding:10px 13px;border-radius:9px;font-weight:600}.danger{color:#a23225}.menuitem{padding:16px}.menuitem .emoji{font-size:35px}.menuitem h3{margin:8px 0}.price{font-size:20px;font-weight:800;color:var(--b)}.billgrid{display:grid;grid-template-columns:1.6fr .85fr;gap:16px}.controls{display:grid;grid-template-columns:1fr 1fr 110px 80px auto;gap:9px;align-items:end}.controls label{margin:0 0 6px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;margin-top:15px;min-width:550px}th,td{text-align:left;border-bottom:1px solid #f0e1d1;padding:11px 8px;font-size:13px}th{background:#fff1de}.summaryrow{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #f0e1d1}.total{font-size:21px;font-weight:800;color:var(--b);border:0}.payments{display:flex;gap:8px;margin:12px 0}.payments button{flex:1}.payments .sel{background:#ffe4ae}.actions{display:flex;gap:8px}.actions button{flex:1}.badge{background:#e1f4e3;color:#276e36;border-radius:15px;padding:5px 9px;font-size:11px;font-weight:700}.low{background:#ffedbe;color:#855900}.reports{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.report{padding:18px}.report strong{font-size:25px;display:block;margin:8px 0}.modalbg{position:fixed;inset:0;background:#170b0588;display:grid;place-items:center;padding:18px}.modalbox{background:white;padding:22px;border-radius:15px;width:min(460px,100%)}#toast{position:fixed;bottom:20px;right:20px;background:#502204;color:white;padding:13px 18px;border-radius:10px;opacity:0;transition:.2s;z-index:10}#toast.show{opacity:1}@media(max-width:1150px){.stats,.categories,.menu-grid{grid-template-columns:repeat(2,1fr)}.billgrid{grid-template-columns:1fr}}@media(max-width:760px){.login{grid-template-columns:1fr;padding:10px}.login-art{min-height:230px;border-radius:15px 15px 0 0}.login-form{border-radius:0 0 15px 15px;padding:25px}.side{width:70px;padding:12px 6px}.sidebrand{font-size:0;text-align:center}.side>small{display:none}.side nav button{font-size:0;text-align:center;padding:14px 4px}.logout{font-size:0}.logout:after{content:'↪';font-size:20px}main{margin-left:70px}header{padding:20px 12px;font-size:14px}header span{display:none}#content{padding:17px}.stats{gap:8px}.stat{padding:10px}.stat strong{font-size:18px}.heading h1{font-size:23px}.date{display:none}.controls{grid-template-columns:1fr 1fr}.reports{grid-template-columns:1fr 1fr}}@media(max-width:450px){.categories,.menu-grid,.stats,.reports{grid-template-columns:1fr 1fr}}
+
+/* =========================================================
+   HYPSS-CAFE LOGIN PAGE — APPROVED COMPACT CARD DESIGN
+   Keeps all existing dashboard, billing, orders and reports styles above.
+   ========================================================= */
+
+body:has(.login) {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8e8d7, #fff3e9);
+}
+
+.login {
+    width: min(1120px, calc(100% - 48px));
+    min-height: 660px;
+    margin: 48px auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 49% 51%;
+    background: #fffaf2;
+    border: 1px solid #f0ddc6;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(100, 52, 13, 0.15);
+    align-items: stretch;
+}
+
+.login-art {
+    background-image: url('./assets/cafe-background.jpg');
+    background-position: center center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.login-art::before { content: none; }
+.login-art-content { display: none !important; }
+
+.bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    max-width: calc(100% - 50px);
+    padding: 9px 15px;
+    border-radius: 25px;
+    background: rgba(35, 18, 5, 0.82);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-shadow: none;
+}
+
+.login-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    min-height: 660px;
+    padding: 35px 34px;
+    background: #fffaf2;
+    border-radius: 0 29px 29px 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+.login-inner {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 445px;
+    min-width: 0;
+    margin: auto;
+    padding: 24px 26px;
+    background: #fffaf4;
+    border: 1px solid #f2e3d2;
+    border-radius: 28px;
+    box-shadow: 0 8px 25px rgba(124, 66, 14, 0.06);
+}
+
+.brand-icons { font-size: 38px; margin-bottom: 5px; letter-spacing: 9px; }
+.logo.small { font-size: 37px; color: #572606; margin-bottom: 5px; font-weight: 800; }
+.login-form h2 { font-size: 29px; margin: 12px 0 7px; color: #171717; font-weight: 800; }
+.welcome-name { color: #a64b0a; font-weight: 700; font-size: 14px; margin: 9px 0 24px; }
+
+.login-form label {
+    display: block;
+    width: 100%;
+    margin: 14px 0 7px;
+    text-align: left;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.login-form input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #ead9c5;
+    border-radius: 11px;
+    background: #fff;
+    color: #2c190d;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-form input:focus {
+    border-color: #bf6718;
+    box-shadow: 0 0 0 3px rgba(191, 103, 24, 0.12);
+}
+
+.password-control { position: relative; width: 100%; min-width: 0; }
+.password-control input { padding-right: 48px; }
+.password-control button {
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    padding: 7px;
+    border: 0;
+    background: transparent;
+    color: #754015;
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    margin-top: 15px;
+    font-size: 13px;
+}
+.login-options .remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: auto;
+    margin: 0;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.login-options input {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    padding: 0;
+    flex: 0 0 15px;
+}
+.login-options a { color: #a14b0b; text-decoration: none; font-weight: 700; white-space: nowrap; }
+.login-options a:hover { text-decoration: underline; }
+
+.login-form .wide {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 22px;
+    padding: 15px;
+    border: 0;
+    border-radius: 11px;
+    background: linear-gradient(90deg, #672b07, #bf6718);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 800;
+}
+.login-form .wide:hover { filter: brightness(1.08); }
+#loginMsg { min-height: 17px; margin-top: 9px; color: #a12718; font-size: 12px; }
+.login-form small { display: block; margin-top: 22px; font-size: 12px; color: #826e5c; }
+.login-form .copyright { margin-top: 11px; }
+
+@media (max-width: 900px) {
+    .login { width: min(760px, calc(100% - 32px)); grid-template-columns: 46% 54%; min-height: 600px; margin: 28px auto; }
+    .login-art, .login-form { min-height: 600px; }
+    .login-form { padding: 24px 18px; }
+    .login-inner { padding: 22px 18px; }
+}
+
+@media (max-width: 760px) {
+    .login {
+        width: calc(100% - 24px);
+        min-height: auto;
+        margin: 12px auto;
+        padding: 0;
+        grid-template-columns: 1fr;
+        border-radius: 20px;
+    }
+    .login-art {
+        min-height: 280px;
+        height: 280px;
+        border-radius: 19px 19px 0 0;
+        background-position: center 38%;
+    }
+    .login-form { min-height: auto; padding: 24px 18px; border-radius: 0 0 19px 19px; }
+    .login-inner { max-width: 480px; padding: 22px 18px; border-radius: 18px; }
+    .brand-icons { font-size: 30px; }
+    .logo.small { font-size: 30px; }
+    .login-form h2 { font-size: 25px; }
+    .bottom { bottom: 12px; left: 12px; font-size: 12px; }
+}
+
+@media (max-width: 450px) {
+    .login { width: calc(100% - 16px); margin: 8px auto; }
+    .login-art { min-height: 230px; height: 230px; }
+    .login-form { padding: 16px 10px; }
+    .login-inner { padding: 20px 14px; }
+    .login-options { font-size: 11px; gap: 5px; }
+    .login-form .wide { font-size: 15px; }
+}
+
+/* Hypss-Cafe final login page layout */
+@media (min-width: 761px) {
+
+    .login {
+        width: min(1450px, calc(100% - 60px));
+        min-height: 780px;
+        margin: 30px auto;
+        padding: 0;
+
+        display: grid;
+        grid-template-columns: 58% 42%;
+
+        align-items: stretch;
+        overflow: hidden;
+        border-radius: 30px;
+    }
+
+    /* Left image panel */
+    .login-art {
+        width: 100%;
+        min-width: 0;
+        min-height: 780px;
+        height: 100%;
+
+        background-size: 100% 100%;
+        background-position: center 10px;
+        background-repeat: no-repeat;
+
+        border-radius: 29px 0 0 29px;
+    }
+
+    /* Right login panel */
+    .login-form {
+        width: 100%;
+        min-width: 0;
+        min-height: 780px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 35px 24px;
+        border-radius: 0 29px 29px 0;
+    }
+
+    /* Increase login card height */
+    .login-inner {
+        width: 100%;
+        max-width: 445px;
+        min-height: 650px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        padding: 38px 28px;
+        margin: auto;
+    }
+
+    .brand-icons {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .logo.small {
+        font-size: 38px;
+    }
+
+    .login-form h2 {
+        font-size: 30px;
+        margin: 16px 0 8px;
+    }
+
+    .welcome-name {
+        margin-bottom: 28px;
+    }
+
+    .login-form label {
+        margin-top: 18px;
+    }
+
+    .login-form input {
+        padding: 14px 15px;
+    }
+
+    .login-form .wide {
+        margin-top: 26px;
+        padding: 16px;
+    }
+
+    .login-form small {
+        margin-top: 28px;
+    }
+}
+
+/* Mobile responsive layout */
+@media (max-width: 760px) {
+    .login {
+        width: calc(100% - 20px);
+        min-height: auto;
+        margin: 10px auto;
+        grid-template-columns: 1fr;
+    }
+
+    .login-art {
+        min-height: 280px;
+        height: 280px;
+        background-size: cover;
+    }
+
+    .login-form {
+        min-height: auto;
+        padding: 24px 18px;
+    }
+
+    .login-inner {
+        min-height: auto;
+        padding: 25px 20px;
+    }
+}
+
+/* ==========================================
+   HYPSS-CAFE DASHBOARD DESIGN FIX
+   ========================================== */
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.dashboard-heading h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    color: #28170c;
+}
+
+.dashboard-heading p {
+    margin: 0;
+    color: #826e5c;
+    font-size: 15px;
+}
+
+.date-badge {
+    white-space: nowrap;
+    background: #fff8ed;
+    border: 1px solid #ecd6bd;
+    border-radius: 30px;
+    padding: 12px 17px;
+    font-weight: 700;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 22px 0 30px;
+}
+
+.stat-card {
+    min-height: 112px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 5px 15px rgba(70, 35, 10, .08);
+}
+
+.stat-card span {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    color: #382315;
+}
+
+.stat-card strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 29px;
+    font-weight: 800;
+    color: #28170c;
+}
+
+.stat-icon {
+    width: 62px;
+    height: 62px;
+    flex: 0 0 62px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 31px;
+    background: rgba(255,255,255,.55);
+}
+
+.stat-orange {
+    background: #fff0dc;
+}
+
+.stat-green {
+    background: #e0f4df;
+}
+
+.stat-blue {
+    background: #dceaff;
+}
+
+.stat-purple {
+    background: #f0e0ff;
+}
+
+.section-title {
+    font-size: 25px;
+    font-weight: 800;
+    color: #572606;
+    margin: 25px 0 18px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.category-card {
+    min-width: 0;
+    min-height: 185px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    cursor: pointer;
+    background: linear-gradient(145deg, #fff8ed, #f4dfc5);
+    border: 1px solid #e8cfad;
+    border-radius: 17px;
+    box-shadow: 0 5px 13px rgba(75, 38, 10, .10);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 20px rgba(75, 38, 10, .16);
+}
+
+.category-emoji {
+    min-height: 115px;
+    display: grid;
+    place-items: center;
+    font-size: 65px;
+    background: linear-gradient(135deg, #6b300c, #c17a37);
+}
+
+.category-info {
+    min-height: 67px;
+    padding: 12px 14px;
+    background: #fff8ed;
+}
+
+.category-info h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #38200e;
+}
+
+.category-info span {
+    font-size: 13px;
+    color: #806b58;
+}
+
+.category-arrow {
+    position: absolute;
+    right: 13px;
+    bottom: 17px;
+    font-size: 23px;
+    color: #572606;
+}
+
+
+/* Hypss-Cafe sidebar background */
+.side {
+    display: flex;
+    flex-direction: column;
+    background: #421B04 !important;
+    background-color: #421B04 !important;
+}
+
+
+/* Coffee image with transparent fading edges */
+.side::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 320px;
+    min-height: 320px;
+    margin-top: auto;
+    flex-shrink: 0;
+
+    background-image: url("assets/sidebar-coffee.jpg");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+
+    border: none;
+    outline: none;
+    box-shadow: none;
+    border-radius: 0;
+
+    /* Fade all four edges into the existing sidebar */
+    -webkit-mask-image:
+        linear-gradient(to bottom, transparent 0%, black 20%, black 78%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to bottom, transparent 0%, black 20%, black 78%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
+/* Hide coffee image on mobile */
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
+/* Hide coffee decoration on mobile */
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
+
+
+    /* Smooth blending at both top and bottom */
+-webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 18%,
+    black 88%,
+    transparent 100%
+);
+
+mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 18%,
+    black 88%,
+    transparent 100%
+);
+
+    border: none;
+    border-radius: 0;
+    flex-shrink: 0;
+}
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
+
+/* Hide decoration on mobile sidebar */
+@media (max-width: 760px) {
+    .side::after {
+        display: none;
+    }
+}
+
+
+/* Responsive dashboard */
+@media (max-width: 1200px) {
+    .category-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .dashboard-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-heading h1 {
+        font-size: 24px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .stat-icon {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+        font-size: 22px;
+    }
+
+    .stat-card strong {
+        font-size: 20px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+
+/* DASHBOARD DESIGN */
+
+.dashboard-page {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.dashboard-heading h1 {
+  font-size: 30px;
+  color: #43200c;
+  margin: 0 0 8px;
+}
+
+.dashboard-heading p {
+  color: #66584e;
+  margin: 0;
+  font-size: 15px;
+}
+
+.date-badge {
+  background: #fff8ee;
+  border: 1px solid #ead9c1;
+  border-radius: 30px;
+  padding: 12px 18px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 22px;
+  box-shadow: 0 4px 12px rgba(80, 40, 10, .08);
+  min-width: 0;
+}
+
+.stat-card span {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 28px;
+  color: #39200f;
+}
+
+.stat-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  flex-shrink: 0;
+  background: rgba(255,255,255,.5);
+}
+
+.stat-orange { background: #ffecd5; }
+.stat-green { background: #dff3df; }
+.stat-blue { background: #dceaff; }
+.stat-purple { background: #f0ddff; }
+
+.section-title {
+  font-size: 25px;
+  color: #542b11;
+  margin: 24px 0 20px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category-card {
+  background: #fffaf2;
+  border: 1px solid #ead6b8;
+  border-radius: 17px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 9px rgba(80, 40, 10, .09);
+  transition: transform .2s, box-shadow .2s;
+  min-width: 0;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(80, 40, 10, .16);
+}
+
+.category-photo {
+  width: 100%;
+  height: 145px;
+  background: linear-gradient(135deg, #5c2b0d, #bd742c);
+  overflow: hidden;
+}
+
+.category-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+/* Show the complete Biscuits and snacks image */
+.category-card[data-category="Biscuits,Lay's Chips"] .category-photo img {
+  object-fit: contain;
+  object-position: center center;
+  background: #5c2b0d;
+}
+
+
+.category-info {
+  min-height: 65px;
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.category-info h3 {
+  font-size: 16px;
+  color: #321b0c;
+  margin: 0 0 5px;
+}
+
+.category-info span {
+  color: #74675c;
+  font-size: 13px;
+}
+
+.category-info .category-arrow {
+  font-size: 23px;
+  color: #6b320e;
+}
+
+/* RESPONSIVE DASHBOARD */
+
+@media (max-width: 1100px) {
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .dashboard-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .category-photo {
+    height: 115px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Coffee & Tea category image */
+.category-card[data-category="Coffee & Tea"] .category-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* FIX: Fill category images without brown side spaces */
+
+.category-photo {
+  width: 100%;
+  height: 130px;
+  overflow: hidden;
+  background: transparent;
+  padding: 0;
+}
+
+.category-photo img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center center;
+  display: block;
+  margin: 0;
+}
+
+
+/* Soft Drinks only - show complete bottle caps */
+.category-card[data-category="Soft Drinks"] .category-photo {
+  overflow: hidden;
+}
+
+.category-card[data-category="Soft Drinks"] .category-photo img {
+  object-fit: cover !important;
+  object-position: center 15% !important;
+}
+
+
+/* Hypss Cafe - Category image correction */
+
+.category-card {
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: #fff8ed !important;
+}
+
+.category-photo {
+    width: 100% !important;
+    height: 145px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 16px 16px 0 0 !important;
+}
+
+.category-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.category-info {
+    margin: 0 !important;
+    background: #fff8ed !important;
+}
+
+
+/* =========================================================
+   MENU CATEGORY ITEM CARDS — ADDITIVE OVERRIDE ONLY
+   Keeps the approved login, dashboard, sidebar and other pages intact.
+   ========================================================= */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+.menu-card {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 0 16px;
+  background: #fffaf2;
+  border: 1px solid #ead6b8;
+  border-radius: 16px;
+  box-shadow: 0 5px 14px rgba(80, 40, 10, .09);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.menu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(80, 40, 10, .14);
+}
+.menu-card-photo {
+  width: 100%;
+  height: 125px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 7px;
+  box-sizing: border-box;
+  background: #fff8ed;
+}
+.menu-card-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+}
+.menu-card-emoji {
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  font-size: 62px;
+  background: linear-gradient(135deg, #fff0dc, #e9c9a4);
+}
+.menu-card h3 {
+  width: 100%;
+  min-height: 42px;
+  margin: 13px 10px 4px;
+  padding: 0 8px;
+  display: grid;
+  place-items: center;
+  color: #38200e;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+.menu-card-price {
+  margin: 4px 0 12px;
+  color: #672b07;
+  font-size: 19px;
+  font-weight: 800;
+}
+.menu-card-edit {
+  margin-top: auto;
+  padding: 9px 18px;
+  border: 1px solid #d9b78f;
+  border-radius: 9px;
+  background: #fff1de;
+  color: #672b07;
+  font-weight: 700;
+}
+.menu-card-edit:hover { background: #ffe2bd; }
+.menu-empty { grid-column: 1 / -1; padding: 28px; text-align: center; color: #826e5c; }
+@media (max-width: 1150px) {
+  .menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+  .menu-card-photo { height: 110px; padding: 5px; }
+  .menu-card h3 { font-size: 14px; }
+}
+
+
+/* FINAL FIX: show the entire drink image, including cup and saucer */
+.menu-card-photo {
+  height: 145px !important;
+  padding: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  background: #fff8ed !important;
+}
+.menu-card-photo img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+@media (max-width: 760px) {
+  .menu-card-photo { height: 125px !important; }
+}
+
+/* FULL-WIDTH MENU PHOTOS: medium height, edge-to-edge, less cropping */
+.menu-card-photo {
+  width: 100% !important;
+  height: 190px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  background: #ead2b2 !important;
+}
+.menu-card-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+.menu-card-emoji {
+  width: 100% !important;
+  height: 100% !important;
+}
+@media (max-width: 760px) {
+  .menu-card-photo { height: 155px !important; }
+}
+
+/* APPROVED COFFEE & TEA IMAGE LAYOUT — medium height, complete cup visible */
+.menu-card-photo {
+  width: 100% !important;
+  height: 170px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  background: linear-gradient(180deg, #6b421f 0%, #a87545 48%, #70421f 100%) !important;
+}
+.menu-card-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.menu-card-emoji {
+  width: 100% !important;
+  height: 100% !important;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, #6b421f 0%, #a87545 48%, #70421f 100%) !important;
+}
+@media (max-width: 760px) {
+  .menu-card-photo { height: 145px !important; }
+}
+
+
+/* =========================================================
+   JUICES + MILKSHAKES — APPROVED FULL-WIDTH PHOTO DESIGN
+   Scoped only to the Juices category; all other pages/cards
+   keep their existing image sizing and styling.
+   ========================================================= */
+.menu-card[data-menu-category="Juices"] .menu-card-photo {
+  width: 100% !important;
+  height: 185px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  background: #4b260e !important;
+  border-radius: 15px 15px 0 0 !important;
+}
+.menu-card[data-menu-category="Juices"] .menu-card-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.menu-card[data-menu-category="Juices"] .menu-card-photo .menu-card-emoji {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  .menu-card[data-menu-category="Juices"] .menu-card-photo {
+    height: 145px !important;
+  }
+}
